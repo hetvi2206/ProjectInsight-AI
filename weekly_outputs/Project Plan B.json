@@ -1,0 +1,67 @@
+{
+  "project_name": "Zycus - UniSan S2P Implementation",
+  "report_date": "2026-07-02",
+  "overall_status": "AMBER",
+  "overall_score": 0.77,
+  "narrative_summary": "The Zycus - UniSan S2P Implementation project is currently at an AMBER status, primarily due to persistent schedule slippage with one critical milestone overdue and no forecast end-date provided. A comprehensive risk assessment is hindered by significant data quality gaps, specifically the inability to evaluate budget burn and stakeholder sentiment. The absence of detailed project manager commentary further limits insight into underlying issues.",
+  "dimensions": [
+    {
+      "name": "Schedule Slippage",
+      "status": "AMBER",
+      "reason": "No forecast end-date was supplied. 1 of 17 due milestones are late, a moderate early warning sign.",
+      "data_quality_note": "Forecast end date missing; inferred from milestone history.",
+      "weight_used": 0.462
+    },
+    {
+      "name": "Budget Burn",
+      "status": null,
+      "reason": "Insufficient data to assess budget burn (missing or invalid budget_total/budget_spent).",
+      "data_quality_note": "budget_total or budget_spent missing/invalid.",
+      "weight_used": 0.0
+    },
+    {
+      "name": "Milestone Health",
+      "status": "AMBER",
+      "reason": "1 of 17 due milestone(s) are late (0 additional upcoming milestone(s) flagged at-risk) \u2014 a moderate warning sign worth tracking closely.",
+      "data_quality_note": null,
+      "weight_used": 0.308
+    },
+    {
+      "name": "Blockers",
+      "status": "GREEN",
+      "reason": "No open blockers reported.",
+      "data_quality_note": null,
+      "weight_used": 0.231
+    },
+    {
+      "name": "PM Status-Note Sentiment (proxy)",
+      "status": null,
+      "reason": "No text commentary or scores were provided in the stakeholder_sentiment payload.",
+      "data_quality_note": "stakeholder_sentiment missing or unreadable.",
+      "weight_used": 0.0
+    }
+  ],
+  "data_quality_flags": [
+    "Reconciliation: the source system's own Schedule Health tag reads 'Red', but independent analysis of task dates/milestones computes 'AMBER'. Recommend the PM confirm which is current \u2014 tool-native RAG tags in this export are not always kept in sync with the underlying task data.",
+    "2 of 5 dimensions could not be fully assessed due to incomplete data; weights were redistributed across available signals.",
+    "Budget Burn: budget_total or budget_spent missing/invalid.",
+    "Stakeholder Sentiment: stakeholder_sentiment missing or unreadable."
+  ],
+  "recommended_actions": [
+    "Identify and resolve the root cause for the single late milestone; update its status to complete or provide a revised target date within 24 hours.",
+    "Obtain and input the project's forecast end-date into the project management system to enable accurate schedule slippage assessment.",
+    "Initiate immediate collection of budget_total and budget_spent data from finance or project accounting to enable Budget Burn assessment.",
+    "Distribute a targeted stakeholder sentiment survey to key project stakeholders to gather initial qualitative feedback.",
+    "Track the resolution of the late milestone and ensure its status is updated by the next reporting cycle.",
+    "Establish a recurring weekly task for the Project Manager to review and update the project forecast end-date.",
+    "Implement a weekly reconciliation process for budget_total and budget_spent, ensuring data is consistently available for reporting.",
+    "Integrate a bi-weekly stakeholder sentiment check-in or survey into the project cadence to ensure continuous feedback capture.",
+    "Conduct a detailed review of all upcoming milestones for the next 4 weeks to proactively identify and mitigate any potential risks.",
+    "Inform the Project Sponsor of the AMBER status, specifically highlighting the lack of a forecast end-date and the single late milestone.",
+    "Request executive support to mandate consistent data input for budget metrics (budget_total, budget_spent) and stakeholder sentiment to ensure comprehensive project health reporting.",
+    "Present the current status of the late milestone and the plan for its immediate resolution, seeking any necessary executive intervention to unblock."
+  ],
+  "source_file": "Project Plan B.xlsx",
+  "source_pm": "Rajat Bothra",
+  "source_project_stage": "Training Phase I"
+}

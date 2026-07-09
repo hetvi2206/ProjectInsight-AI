@@ -1,0 +1,9 @@
+# Data Processing & Excel Parsing
+pandas
+openpyxl
+
+# Environment Variable Management
+python-dotenv
+
+# Google Gen AI SDK (for Gemini 2.5 Flash Narratives)
+google-genai

@@ -1,0 +1,209 @@
+{
+  "projects": [
+    {
+      "key": "Project Plan B",
+      "name": "Zycus - UniSan S2P Implementation",
+      "pm": "Rajat Bothra",
+      "stage": "Training Phase I",
+      "overall_status": "AMBER",
+      "overall_score": 0.77,
+      "narrative": "The Zycus - UniSan S2P Implementation project is currently at an AMBER status, primarily due to persistent schedule slippage with one critical milestone overdue and no forecast end-date provided. A comprehensive risk assessment is hindered by significant data quality gaps, specifically the inability to evaluate budget burn and stakeholder sentiment. The absence of detailed project manager commentary further limits insight into underlying issues.",
+      "schedule_reason": "No forecast end-date was supplied. 1 of 17 due milestones are late, a moderate early warning sign.",
+      "milestone_reason": "1 of 17 due milestone(s) are late (0 additional upcoming milestone(s) flagged at-risk) \u2014 a moderate warning sign worth tracking closely.",
+      "blockers_reason": "No open blockers reported.",
+      "blockers_status": "GREEN",
+      "recommended_actions": [
+        "Identify and resolve the root cause for the single late milestone; update its status to complete or provide a revised target date within 24 hours.",
+        "Obtain and input the project's forecast end-date into the project management system to enable accurate schedule slippage assessment.",
+        "Initiate immediate collection of budget_total and budget_spent data from finance or project accounting to enable Budget Burn assessment.",
+        "Distribute a targeted stakeholder sentiment survey to key project stakeholders to gather initial qualitative feedback.",
+        "Track the resolution of the late milestone and ensure its status is updated by the next reporting cycle.",
+        "Establish a recurring weekly task for the Project Manager to review and update the project forecast end-date.",
+        "Implement a weekly reconciliation process for budget_total and budget_spent, ensuring data is consistently available for reporting.",
+        "Integrate a bi-weekly stakeholder sentiment check-in or survey into the project cadence to ensure continuous feedback capture.",
+        "Conduct a detailed review of all upcoming milestones for the next 4 weeks to proactively identify and mitigate any potential risks.",
+        "Inform the Project Sponsor of the AMBER status, specifically highlighting the lack of a forecast end-date and the single late milestone.",
+        "Request executive support to mandate consistent data input for budget metrics (budget_total, budget_spent) and stakeholder sentiment to ensure comprehensive project health reporting.",
+        "Present the current status of the late milestone and the plan for its immediate resolution, seeking any necessary executive intervention to unblock."
+      ],
+      "data_quality_flags": [
+        "Reconciliation: the source system's own Schedule Health tag reads 'Red', but independent analysis of task dates/milestones computes 'AMBER'. Recommend the PM confirm which is current \u2014 tool-native RAG tags in this export are not always kept in sync with the underlying task data.",
+        "2 of 5 dimensions could not be fully assessed due to incomplete data; weights were redistributed across available signals.",
+        "Budget Burn: budget_total or budget_spent missing/invalid.",
+        "Stakeholder Sentiment: stakeholder_sentiment missing or unreadable."
+      ],
+      "trend": [
+        {
+          "checkpoint": "2026-02-28",
+          "score": 0.0,
+          "status": "GREEN"
+        },
+        {
+          "checkpoint": "2026-03-31",
+          "score": 0.0,
+          "status": "GREEN"
+        },
+        {
+          "checkpoint": "2026-04-30",
+          "score": 0.0,
+          "status": "GREEN"
+        },
+        {
+          "checkpoint": "2026-05-31",
+          "score": 0.0,
+          "status": "GREEN"
+        },
+        {
+          "checkpoint": "2026-06-30",
+          "score": 0.77,
+          "status": "AMBER"
+        },
+        {
+          "checkpoint": "2026-07-02",
+          "score": 0.77,
+          "status": "AMBER"
+        }
+      ]
+    },
+    {
+      "key": "S2P Project",
+      "name": "Zycus - Titan S2P Implementation",
+      "pm": "Aftab Hashambhai",
+      "stage": "Configuration and Build phase",
+      "overall_status": "RED",
+      "overall_score": 2.0,
+      "narrative": "The Zycus - Titan S2P Implementation project is currently in a critical RED status, characterized by significant schedule slippage, with 64% of due milestones late and 7 high-severity blockers actively threatening delivery. Stakeholder sentiment is notably concerned due to impacted workshop dates and critical pending client dependencies. Without immediate intervention, the project trajectory indicates further degradation.",
+      "schedule_reason": "No forecast end-date was supplied. 7 of 11 due milestones are late (64%), indicating likely schedule slippage.",
+      "milestone_reason": "8 of 11 due milestone(s) are late (1 additional upcoming milestone(s) flagged at-risk), 75% of tracked milestones affected \u2014 a pattern of delivery slippage.",
+      "blockers_reason": "7 high-severity blocker(s) open, including 13 open >21 days (plus 11 medium-severity). Actively threatens delivery.",
+      "blockers_status": "RED",
+      "recommended_actions": [
+        "Convene an urgent 1-hour war room with Vinayaka Soratoor and Aftab Hashambhai to resolve 'JDE field mapping for PO outbound & GR Inbound' and 'PH name change'.",
+        "Directly contact OTK to confirm immediate sample data provision for Design conclusion and secure commitment for complete data by July 10.",
+        "Assign owners and target resolution dates for all 7 high-severity 'On hold' and 'Flagged at-risk' blockers, prioritizing those open >21 days.",
+        "PM to immediately obtain and input budget_total and budget_spent figures to enable budget burn assessment.",
+        "Conduct a full schedule review to establish a new forecast end-date, incorporating all current delays and dependencies. Publish the revised schedule by end of week.",
+        "For all 13 blockers open >21 days (especially critical path tasks), conduct individual deep-dive sessions to identify root causes, assign clear owners, and define mitigation plans.",
+        "Work with stakeholders to formally reschedule all impacted onsite workshop dates, ensuring critical items like JDE mapping and P2P/iSupplier Configuration are prioritized and calendared.",
+        "Implement a process to ensure all required project data (e.g., budget, forecast dates) is consistently provided and validated to prevent future assessment gaps.",
+        "Expedite sign-off for 'Go Value discussion & Project Plan' and 'Draft IAD discussion & Sign off' by scheduling dedicated review meetings with relevant stakeholders.",
+        "Escalate to the Steering Committee/Sponsor the RED project status, significant schedule slippage (75% milestones affected), and the impact of 'parallel phase 1 activities' on Phase 2. Request immediate intervention to resolve resource contention and re-prioritize project activities.",
+        "Present the re-baselined schedule and the high volume of critical path blockers to the Executive Sponsor. Seek approval for a revised project timeline and discuss potential scope adjustments if current resource constraints persist.",
+        "Highlight the 7 high-severity blockers and 13 aged critical path blockers to the Executive Sponsor, emphasizing their direct threat to delivery and requesting executive support to unblock key dependencies (e.g., OTK data, D&B credentials, workshop availability)."
+      ],
+      "data_quality_flags": [
+        "Reconciliation: the source system's own Schedule Health tag reads 'Green', but independent analysis of task dates/milestones computes 'RED'. Recommend the PM confirm which is current \u2014 tool-native RAG tags in this export are not always kept in sync with the underlying task data.",
+        "1 of 5 dimensions could not be fully assessed due to incomplete data; weights were redistributed across available signals.",
+        "Budget Burn: budget_total or budget_spent missing/invalid."
+      ],
+      "trend": [
+        {
+          "checkpoint": "2025-12-31",
+          "score": 0.0,
+          "status": "GREEN"
+        },
+        {
+          "checkpoint": "2026-01-31",
+          "score": 0.0,
+          "status": "GREEN"
+        },
+        {
+          "checkpoint": "2026-02-28",
+          "score": 0.0,
+          "status": "GREEN"
+        },
+        {
+          "checkpoint": "2026-03-31",
+          "score": 1.23,
+          "status": "AMBER"
+        },
+        {
+          "checkpoint": "2026-04-30",
+          "score": 1.54,
+          "status": "RED"
+        },
+        {
+          "checkpoint": "2026-05-31",
+          "score": 2.0,
+          "status": "RED"
+        },
+        {
+          "checkpoint": "2026-06-30",
+          "score": 2.0,
+          "status": "RED"
+        },
+        {
+          "checkpoint": "2026-07-02",
+          "score": 2.0,
+          "status": "RED"
+        }
+      ]
+    }
+  ],
+  "portfolio_trends": {
+    "macro_narrative": "The portfolio is currently facing significant delivery challenges, primarily due to systemic schedule planning deficiencies and critical client-side data and dependency bottlenecks, severely impacting the \"Zycus - Titan S2P Implementation\" project. Both projects exhibit a consistent lack of forecast end-dates and financial reporting, indicating a broader need for improved data governance and project management rigor. Urgent intervention is required to address the severe delays and unblock critical path items, particularly for the Titan project, to prevent further portfolio degradation.",
+    "identified_trends": [
+      {
+        "trend_name": "Systemic Schedule Planning & Tracking Deficiencies",
+        "direction": "DEGRADING",
+        "impacted_projects": [
+          "Zycus - Titan S2P Implementation",
+          "Zycus - UniSan S2P Implementation"
+        ],
+        "analytical_proof": "Both projects lack a supplied forecast end-date. \"Zycus - Titan S2P Implementation\" shows severe slippage with 64% of due milestones late and and 75% of tracked milestones affected. \"Zycus - UniSan S2P Implementation\" also reports 1 of 17 due milestones late, indicating a consistent challenge in schedule adherence and forward-looking planning across the portfolio."
+      },
+      {
+        "trend_name": "Client-Side Data & Dependency Bottlenecks",
+        "direction": "DEGRADING",
+        "impacted_projects": [
+          "Zycus - Titan S2P Implementation"
+        ],
+        "analytical_proof": "\"Zycus - Titan S2P Implementation\" is critically impacted by pending client actions, including \"OTK to provide Sample for processing further\", \"JDE mapping is pending\", and \"PH name need to be changed\". Multiple high-severity blockers are \"On hold\" or \"Flagged at-risk\" due to external dependencies, significantly delaying critical-path tasks by 41-63 days."
+      },
+      {
+        "trend_name": "Incomplete Financial Reporting",
+        "direction": "STABLE",
+        "impacted_projects": [
+          "Zycus - Titan S2P Implementation",
+          "Zycus - UniSan S2P Implementation"
+        ],
+        "analytical_proof": "Both projects explicitly state \"Insufficient data to assess budget burn (missing or invalid budget_total/budget_spent)\", indicating a systemic gap in financial data provision or tracking across the portfolio."
+      }
+    ]
+  },
+  "portfolio_risks": {
+    "high_exposure_alerts": [
+      {
+        "risk_title": "Critical Financial Visibility Gap",
+        "target_project": "Zycus - UniSan S2P Implementation",
+        "trigger_signals": [
+          "Insufficient data to assess budget burn (missing or invalid budget_total/budget_spent).",
+          "Project overall_status is AMBER, potentially masking deeper financial instability."
+        ],
+        "time_to_impact_days": 30,
+        "proactive_mitigation": "Mandate immediate provision of complete budget data (total and spent) and establish a weekly financial tracking and reporting process to gain critical financial oversight."
+      },
+      {
+        "risk_title": "Suppressed Issue Reporting & Lack of PM Transparency",
+        "target_project": "Zycus - UniSan S2P Implementation",
+        "trigger_signals": [
+          "No open blockers reported despite 1 of 17 due milestones being late.",
+          "No text commentary or scores provided in the stakeholder_sentiment payload.",
+          "PM notes explicitly state 'None'."
+        ],
+        "time_to_impact_days": 14,
+        "proactive_mitigation": "Conduct an urgent deep-dive review with the Project Manager to understand current issue management practices. Implement mandatory weekly qualitative PM notes, including identified risks, challenges, and dependencies. Reinforce formal blocker logging and tracking."
+      },
+      {
+        "risk_title": "Undefined Financial Exposure & Budget Control Failure",
+        "target_project": "Zycus - Titan S2P Implementation",
+        "trigger_signals": [
+          "Insufficient data to assess budget burn (missing or invalid budget_total/budget_spent).",
+          "Project overall_status is RED, indicating existing problems are likely exacerbated by a complete financial blind spot."
+        ],
+        "time_to_impact_days": 30,
+        "proactive_mitigation": "Immediately assign a dedicated finance resource to reconcile and report all project budget data. Implement daily budget burn tracking and variance analysis to understand the true financial position and inform recovery plans."
+      }
+    ]
+  }
+}

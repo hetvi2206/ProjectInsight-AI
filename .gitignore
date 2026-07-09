@@ -1,0 +1,31 @@
+# Python environment and compiler caches
+__pycache__/
+*.pyc
+myenv/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+
+# Node environment dependencies (inside deck folder)
+deck/node_modules/
+node_modules/
+npm-debug.log*
+
+# Environment variables and API credentials
+.env
+.env.local
+*.env
+!.env.example
+
+# OS specific files
+DS_Store
+Thumbs.db
+.vscode/

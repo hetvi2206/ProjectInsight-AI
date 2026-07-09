@@ -1,0 +1,174 @@
+{
+  "S2P Project": [
+    {
+      "checkpoint": "2025-12-31",
+      "overall_status": "GREEN",
+      "overall_score": 0.0,
+      "dimension_status": {
+        "Schedule Slippage": "GREEN",
+        "Budget Burn": null,
+        "Milestone Health": "GREEN",
+        "Blockers": "GREEN",
+        "PM Status-Note Sentiment (proxy)": null
+      }
+    },
+    {
+      "checkpoint": "2026-01-31",
+      "overall_status": "GREEN",
+      "overall_score": 0.0,
+      "dimension_status": {
+        "Schedule Slippage": "GREEN",
+        "Budget Burn": null,
+        "Milestone Health": "GREEN",
+        "Blockers": "GREEN",
+        "PM Status-Note Sentiment (proxy)": null
+      }
+    },
+    {
+      "checkpoint": "2026-02-28",
+      "overall_status": "GREEN",
+      "overall_score": 0.0,
+      "dimension_status": {
+        "Schedule Slippage": "GREEN",
+        "Budget Burn": null,
+        "Milestone Health": "GREEN",
+        "Blockers": "GREEN",
+        "PM Status-Note Sentiment (proxy)": null
+      }
+    },
+    {
+      "checkpoint": "2026-03-31",
+      "overall_status": "AMBER",
+      "overall_score": 1.23,
+      "dimension_status": {
+        "Schedule Slippage": "AMBER",
+        "Budget Burn": null,
+        "Milestone Health": "AMBER",
+        "Blockers": "RED",
+        "PM Status-Note Sentiment (proxy)": null
+      }
+    },
+    {
+      "checkpoint": "2026-04-30",
+      "overall_status": "RED",
+      "overall_score": 1.54,
+      "dimension_status": {
+        "Schedule Slippage": "AMBER",
+        "Budget Burn": null,
+        "Milestone Health": "RED",
+        "Blockers": "RED",
+        "PM Status-Note Sentiment (proxy)": null
+      }
+    },
+    {
+      "checkpoint": "2026-05-31",
+      "overall_status": "RED",
+      "overall_score": 2.0,
+      "dimension_status": {
+        "Schedule Slippage": "RED",
+        "Budget Burn": null,
+        "Milestone Health": "RED",
+        "Blockers": "RED",
+        "PM Status-Note Sentiment (proxy)": "RED"
+      }
+    },
+    {
+      "checkpoint": "2026-06-30",
+      "overall_status": "RED",
+      "overall_score": 2.0,
+      "dimension_status": {
+        "Schedule Slippage": "RED",
+        "Budget Burn": null,
+        "Milestone Health": "RED",
+        "Blockers": "RED",
+        "PM Status-Note Sentiment (proxy)": "RED"
+      }
+    },
+    {
+      "checkpoint": "2026-07-02",
+      "overall_status": "RED",
+      "overall_score": 2.0,
+      "dimension_status": {
+        "Schedule Slippage": "RED",
+        "Budget Burn": null,
+        "Milestone Health": "RED",
+        "Blockers": "RED",
+        "PM Status-Note Sentiment (proxy)": "RED"
+      }
+    }
+  ],
+  "Project Plan B": [
+    {
+      "checkpoint": "2026-02-28",
+      "overall_status": "GREEN",
+      "overall_score": 0.0,
+      "dimension_status": {
+        "Schedule Slippage": "GREEN",
+        "Budget Burn": null,
+        "Milestone Health": "GREEN",
+        "Blockers": "GREEN",
+        "PM Status-Note Sentiment (proxy)": null
+      }
+    },
+    {
+      "checkpoint": "2026-03-31",
+      "overall_status": "GREEN",
+      "overall_score": 0.0,
+      "dimension_status": {
+        "Schedule Slippage": "GREEN",
+        "Budget Burn": null,
+        "Milestone Health": "GREEN",
+        "Blockers": "GREEN",
+        "PM Status-Note Sentiment (proxy)": null
+      }
+    },
+    {
+      "checkpoint": "2026-04-30",
+      "overall_status": "GREEN",
+      "overall_score": 0.0,
+      "dimension_status": {
+        "Schedule Slippage": "GREEN",
+        "Budget Burn": null,
+        "Milestone Health": "GREEN",
+        "Blockers": "GREEN",
+        "PM Status-Note Sentiment (proxy)": null
+      }
+    },
+    {
+      "checkpoint": "2026-05-31",
+      "overall_status": "GREEN",
+      "overall_score": 0.0,
+      "dimension_status": {
+        "Schedule Slippage": "GREEN",
+        "Budget Burn": null,
+        "Milestone Health": "GREEN",
+        "Blockers": "GREEN",
+        "PM Status-Note Sentiment (proxy)": null
+      }
+    },
+    {
+      "checkpoint": "2026-06-30",
+      "overall_status": "AMBER",
+      "overall_score": 0.77,
+      "dimension_status": {
+        "Schedule Slippage": "AMBER",
+        "Budget Burn": null,
+        "Milestone Health": "AMBER",
+        "Blockers": "GREEN",
+        "PM Status-Note Sentiment (proxy)": null
+      }
+    },
+    {
+      "checkpoint": "2026-07-02",
+      "overall_status": "AMBER",
+      "overall_score": 0.77,
+      "dimension_status": {
+        "Schedule Slippage": "AMBER",
+        "Budget Burn": null,
+        "Milestone Health": "AMBER",
+        "Blockers": "GREEN",
+        "PM Status-Note Sentiment (proxy)": null
+      }
+    }
+  ]
+}

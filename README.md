@@ -113,6 +113,12 @@ updated executive deck with no manual editing.
 
 ## 3. Setup
 
+**Prerequisites:**
+Before getting started, make sure you have the following installed:
+
+- **Python** 3.12 or later
+- **Node.js** v20.18.0 or later
+
 ```bash
 python -m venv .venv && source .venv/bin/activate   # or your preferred env manager
 pip install -r requirements.txt
@@ -134,12 +140,6 @@ cd deck && npm install
 ---
 
 ## 4. Running it
-
-**Prerequisites:**
-Before getting started, make sure you have the following installed:
-
-- **Python** 3.12 or later
-- **Node.js** v20.18.0 or later
 
 ### A. Structured JSON project plans (Phase 2 core agent)
 

@@ -135,6 +135,12 @@ cd deck && npm install
 
 ## 4. Running it
 
+**Prerequisites:**
+Before getting started, make sure you have the following installed:
+
+- **Python** 3.12 or later
+- **Node.js** v20.18.0 or later
+
 ### A. Structured JSON project plans (Phase 2 core agent)
 
 ```bash
@@ -151,8 +157,7 @@ python -m src.main path/to/plans_folder --portfolio --out weekly_outputs --json
 ### B. Real-world Excel/WBS exports (used for the sample data in this repo)
 
 ```bash
-python run_on_excel.py "S2P Project.xlsx" "Project Plan B.xlsx" \
-    --out weekly_outputs --trend-out monthly_trend.json
+python run_on_excel.py "uploads_cache/S2P Project.xlsx" "uploads_cache/Project Plan B.xlsx" --out "weekly_outputs" --trend-out "monthly_trend.json" 
 ```
 
 This writes, per project, a Markdown report and a machine-readable JSON to
